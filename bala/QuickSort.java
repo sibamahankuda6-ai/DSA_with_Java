@@ -8,6 +8,7 @@ public class QuickSort {
             int p = partition(arr, low, high);
 
             quickSort(arr, low, p - 1); //[10]             //[20,40,30]   //[20,30]
+            
             quickSort(arr, p, high);  //[20,40,50,30]        [50]          //[40]
         }
     }
