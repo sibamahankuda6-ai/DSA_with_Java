@@ -13,6 +13,8 @@ public class QuickSort {
         }
     }
 
+    
+
     static int partition(int[] arr, int low, int high) {
         int pivot = arr[low + (high - low) / 2]; // 10           //50                                                    //40
         int i = low;//40                                         //20(0)       2                                         //20(0)
