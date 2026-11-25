@@ -42,6 +42,7 @@ public class QuickSort {
         return i;
     }
 
+    
     public static void main(String[] args) {
         int[] arr = {40, 20, 10, 50, 30};
 
