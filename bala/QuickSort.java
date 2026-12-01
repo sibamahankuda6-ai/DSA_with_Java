@@ -19,6 +19,7 @@ public class QuickSort {
         int pivot = arr[low + (high - low) / 2]; // 10           //50                                                    //40
         int i = low;//40                                         //20(0)       2                                         //20(0)
         int j = high;//30                                        //30(3)                                                  //30(2)
+        
 
         while (i <= j) { //0<=4  //1<=1                         //0<=3                            //3<=2 x                  //0<=2     
             while (arr[i] < pivot) { //40<10 x  //20<10 x        //20<50, 40<50, 50<50 x                                    //20<40, 40<40 x
