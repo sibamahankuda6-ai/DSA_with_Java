@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class Prefix_sum {
     public static void printMax_subArray_sum(int arr[]){
+        
        int currSum = 0 ;
        int maxSum = Integer.MIN_VALUE;
         int prefix[] = new int[arr.length];
